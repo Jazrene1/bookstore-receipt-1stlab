@@ -12,9 +12,9 @@
 
 copies = int(input())
 
-if copies > 10:
-    print("Bulk")
-elif copies > 50:
+if copies >= 50:
     print("Wholesale")
+elif copies >= 10:
+    print("Bulk")
 else:
     print("Retail")
